@@ -62,3 +62,12 @@ Southworth 2011 found a discrepancy between his best-fit a/R_*-derived mean stel
 |Param|Value|
 |-----|-----|
 | ρ_* | 2.415 ± 0.097 ρ_sun|
+
+### Just for fun: [Lecavelier des Etangs+ 2013](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2013A%26A...552A..65L&db_key=AST&link_type=ABSTRACT)
+
+* 3-sigma hint of radio emission detected in eclipse from HAT-P-11 b
+
+
+### [Béky+ 2014](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2014ApJ...788....1B&db_key=AST&link_type=ABSTRACT&high=54b95c33c304408)
+
+> Winn et al. (2010) were the first to note that the ratio between the stellar rotation period of HAT-P-11 and the orbital period of HAT-P-11b is approximately 6:1.
