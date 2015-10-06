@@ -76,6 +76,7 @@ Southworth 2011 found a discrepancy between his best-fit a/R_*-derived mean stel
 
 > There is no satisfactory fit to the observed properties of HAT-P-11 at any age or mass for our grid of standard stellar models, i.e. models using a mixing length calibrated on the solar model, consistent with the primordial helium abundance and the assumed initial solar composition. 
 
+* Density is unusually high, Table 5 has a nice summary of all of the density measurements to date
+
 > A more plausible explanation for the high density  of  HAT-P-11  is  that  this  star  has  an  abnormally  high helium abundance.
 
-* Density is unusually high, Table 5 has a nice summary of all of the density measurements to date
