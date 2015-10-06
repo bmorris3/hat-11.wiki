@@ -1,5 +1,3 @@
-# Literature Review of HAT-P-11(+b)
-
 ### [Bakos+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...710.1724B&db_key=AST&link_type=ABSTRACT&high=54b95c33c314761): Discovery paper
 
 |Param|Value|
