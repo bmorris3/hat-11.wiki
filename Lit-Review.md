@@ -13,18 +13,25 @@
 
 |Param|Value|
 |-----|-----|
-|ρ_* | 2.5127 ± 0.0009 $g cm^{-3}$|
+| ρ_* | 2.5127 ± 0.0009 g cm^-3 |
+
+* Considers results "preliminary"
 
 ### [Deming+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011ApJ...740...33D&db_key=AST&link_type=ABSTRACT&high=54b95c33c309645)
 
 |Param|Value|
 |-----|-----|
+|  P  | 4.8878018 ± 1.6 × 10^-6 |
+
+* I think we should fit for the period with all Kepler transits, as suggested by Deming+ 2011 who called this result "a provisional update".
 
 
 ### [Hirano+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011PASJ...63S.531H&db_key=AST&link_type=ABSTRACT&high=54b95c33c310695)
 
 |Param|Value|
 |-----|-----|
+| lambda | 103 +22 -18 deg |
+
 
 
 ### [Sanchis-Ojeda+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011ApJ...743...61S&db_key=AST&link_type=ABSTRACT&high=54b95c33c308775)
