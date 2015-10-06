@@ -57,7 +57,7 @@
 
 Southworth 2011 found a discrepancy between his best-fit a/R_*-derived mean stellar density and the Christensen-Dalsgaard+ (2010) result:
 
-> Christensen-Dalsgaard et al. (2010) derived ρA = 1.7846 ± 0.0006 ρ (error bar does not account for systematic errors) from the oscillation spectrum of HAT-P-11A in the Kepler light curve. This indicates a much less dense star than I find (2.415 ± 0.097 ρ), a similar situation to HAT-P-7 but with a much stronger discrepancy. Further investigation is needed to understand the disagreement; extra RV measurements would be useful to refine the KA, e cos ω and e sin ω values.
+> Christensen-Dalsgaard et al. (2010) derived ρA = 1.7846 ± 0.0006 ρ_sun (error bar does not account for systematic errors) from the oscillation spectrum of HAT-P-11A in the Kepler light curve. This indicates a much less dense star than I find (2.415 ± 0.097 ρ_sun), a similar situation to HAT-P-7 but with a much stronger discrepancy. Further investigation is needed to understand the disagreement; extra RV measurements would be useful to refine the KA, e cos ω and e sin ω values.
 
 |Param|Value|
 |-----|-----|
