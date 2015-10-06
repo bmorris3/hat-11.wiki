@@ -17,6 +17,14 @@
 
 * Considers results "preliminary"
 
+### [Winn+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...723L.223W&db_key=AST&link_type=ABSTRACT&high=54b95c33c312036)
+
+|Param|Value|
+|-----|-----|
+| ecosw | 0.261 ± 0.082 | 
+| esinw | 0.085 ± 0.043 |
+| lambda | 103 +26 -10 |
+
 ### [Deming+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011ApJ...740...33D&db_key=AST&link_type=ABSTRACT&high=54b95c33c309645)
 
 |Param|Value|
@@ -31,16 +39,27 @@
 |Param|Value|
 |-----|-----|
 | lambda | 103 +22 -18 deg |
-
-
+| e | 0.204 ± 0.036 | 
+| w | 356 +15 -13 deg|
 
 ### [Sanchis-Ojeda+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011ApJ...743...61S&db_key=AST&link_type=ABSTRACT&high=54b95c33c308775)
 
 |Param|Value|
 |-----|-----|
-
+| lambda (a) | 106 +15 -11 deg | 
+| lambda (b) | 121 +24 -21 deg | 
+| stellar i (a) | 80 +4 -3 deg |
+| stellar i (b) | 168 +2 -5 deg |
+ 
+* (a): equator-on solution
+* (b): pole-on solution
 
 ### [Southworth 2011](http://adsabs.harvard.edu/abs/2011MNRAS.417.2166S)
 
+Southworth 2011 found a discrepancy between his best-fit a/R_*-derived mean stellar density and the Christensen-Dalsgaard+ (2010) result:
+
+> Christensen-Dalsgaard et al. (2010) derived ρA = 1.7846 ± 0.0006 ρ (error bar does not account for systematic errors) from the oscillation spectrum of HAT-P-11A in the Kepler light curve. This indicates a much less dense star than I find (2.415 ± 0.097 ρ), a similar situation to HAT-P-7 but with a much stronger discrepancy. Further investigation is needed to understand the disagreement; extra RV measurements would be useful to refine the KA, e cos ω and e sin ω values.
+
 |Param|Value|
 |-----|-----|
+| ρ_* | 2.415 ± 0.097 ρ_sun|
