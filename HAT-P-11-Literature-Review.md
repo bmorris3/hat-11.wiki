@@ -72,7 +72,7 @@ Southworth 2011 found a discrepancy between his best-fit a/R_*-derived mean stel
 
 > Winn et al. (2010) were the first to note that the ratio between the stellar rotation period of HAT-P-11 and the orbital period of HAT-P-11b is approximately 6:1.
 
-### [Fraine+ 2014][http://arxiv.org/abs/1409.8349]
+### [Fraine+ 2014](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2014Natur.513..526F&db_key=AST&link_type=ABSTRACT&high=54b95c33c327010)
 
 >  the planetary atmosphere is predominantly clear down to ~1 mbar
 
