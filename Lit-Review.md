@@ -11,11 +11,11 @@
 
 ### [Christensen-Dalsgaard+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...713L.164C&db_key=AST&link_type=ABSTRACT&high=54b95c33c313666)
 
+"Preliminary" asteroseismic results:
+
 |Param|Value|
 |-----|-----|
 | ρ_* | 2.5127 ± 0.0009 g cm^-3 |
-
-* Considers results "preliminary"
 
 ### [Winn+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...723L.223W&db_key=AST&link_type=ABSTRACT&high=54b95c33c312036)
 
@@ -32,7 +32,6 @@
 |  P  | 4.8878018 ± 1.6 × 10^-6 |
 
 * I think we should fit for the period with all Kepler transits, as suggested by Deming+ 2011 who called this result "a provisional update".
-
 
 ### [Hirano+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011PASJ...63S.531H&db_key=AST&link_type=ABSTRACT&high=54b95c33c310695)
 
