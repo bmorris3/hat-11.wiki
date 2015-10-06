@@ -13,7 +13,7 @@
 
 |Param|Value|
 |-----|-----|
-|ρ_* | 2.5127 ± 0.0009 g cm^-3|
+|ρ_* | 2.5127 ± 0.0009 $g cm^{-3}$|
 
 ### [Deming+ 2011](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2011ApJ...740...33D&db_key=AST&link_type=ABSTRACT&high=54b95c33c309645)
 
