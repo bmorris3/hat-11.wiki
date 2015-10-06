@@ -71,3 +71,11 @@ Southworth 2011 found a discrepancy between his best-fit a/R_*-derived mean stel
 ### [Béky+ 2014](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2014ApJ...788....1B&db_key=AST&link_type=ABSTRACT&high=54b95c33c304408)
 
 > Winn et al. (2010) were the first to note that the ratio between the stellar rotation period of HAT-P-11 and the orbital period of HAT-P-11b is approximately 6:1.
+
+### [Maxted+ 2015](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2015A%26A...577A..90M&db_key=AST&link_type=ABSTRACT&high=54b95c33c304408)
+
+> There is no satisfactory fit to the observed properties of HAT-P-11 at any age or mass for our grid of standard stellar models, i.e. models using a mixing length calibrated on the solar model, consistent with the primordial helium abundance and the assumed initial solar composition. 
+
+> A more plausible explanation for the high density  of  HAT-P-11  is  that  this  star  has  an  abnormally  high helium abundance.
+
+* Density is unusually high, Table 5 has a nice summary of all of the density measurements to date
