@@ -2,6 +2,8 @@
 
 ### [Bakos+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...710.1724B&db_key=AST&link_type=ABSTRACT&high=54b95c33c314761)
 
+|Param|Value|
+|-----|-----|
 | e | 0.198 ± 0.046|
 
 ### [Christensen-Dalsgaard+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...713L.164C&db_key=AST&link_type=ABSTRACT&high=54b95c33c313666)
