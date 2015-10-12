@@ -5,6 +5,7 @@
 | e | 0.198 ± 0.046|
 | w | 355.2 ± 17.3|
 |[Fe/H]| 0.31 ± 0.05 |
+|Teff | 4780 ± 50 K |
 
 
 ### [Christensen-Dalsgaard+ 2010](http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2010ApJ...713L.164C&db_key=AST&link_type=ABSTRACT&high=54b95c33c313666): asteroseismology 
